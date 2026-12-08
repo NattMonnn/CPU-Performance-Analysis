@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =======================================
+
+# Compiled C/C++ binaries & build artifacts (if you add native kernels)
+*.o
+*.obj
+*.exe
+*.out
+build/
+
+# Editor & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Heavy raw benchmark traces (keep small summary CSVs/JSONs tracked)
+results/raw/
+*.perf
+perf.data*
