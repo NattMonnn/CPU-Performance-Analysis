@@ -1,0 +1,4 @@
+CPU (Multiple Threads) = 1896 pts
+CPU (Single Core) = 429 pts
+CPU (Single Threads) = 331 pts
+Clock speed = 3990.24 MHz
