@@ -1,5 +1,12 @@
 CPU i5 13400f 
-max TDP 65w P core 6/12 E core 4/4  
+max TDP 65w P core 6/12 E core 4/4 Threads 16
+Base Clock 2500 Mhz turbo Max 4600 Mhz
 single Coer 514 pts
-  Power 34~37 W A 36w
-  Active Clock 3700
+  Power 34~37W Avg 36w
+  Active Clock 3700 ~ 4000 Mhz
+single Thread 387 pts
+  Power 32~37W   Avg 35w
+  Active Clock 3800 ~ 4000 Mhz
+Multiple Threads 3123
+  Power 85W   Avg 85w
+  Active Clock 3800 Mhz
