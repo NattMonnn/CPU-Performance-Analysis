@@ -1,0 +1,5 @@
+CPU i5 13400f 
+max TDP 65w P core 6/12 E core 4/4  
+single Coer 514 pts
+  Power 34~37 W A 36w
+  Active Clock 3700
