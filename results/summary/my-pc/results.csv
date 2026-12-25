@@ -1,0 +1,2 @@
+machine_tag,condition,trials,median_ms,mean_ms,std_ms,p95_ms,p99_ms,throughput_runs_per_s,peak_rss_mb,status
+my-pc,numpy_vectorized,30,251.573,267.649,79.309,412.749,415.666,3.975,193.97,ok
