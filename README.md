@@ -5,10 +5,11 @@ Reproducible benchmark harness for **CPE-202 (Computer Organization and Architec
 - **Phase 2 (Extension):** Thread/core scaling sweeps (`1 -> N` threads) and optional affinity/contention checks[cite: 2, 6].
 
 ## Repository Layout
-- `configs/baseline.json` — Fixed seed, warm-up, trial count, and comparison conditions.
-- `scripts/` — Runner, telemetry/metadata collector, and plotting scripts.
+- `configs/baseline.json` — Fixed seed, warm-up, trial count, workload sizes, and comparison conditions.
+- `requirements.txt` — Pinned Python dependencies for `.venv` (e.g., `numpy`, `psutil`, `matplotlib`).
+- `scripts/` — Runner, metadata/telemetry collector, and plotting scripts (in progress).
 - `results/raw/` — Ignored local raw traces (keep out of Git).
-- `results/summary/` — Tracked per-machine CSV/JSON summaries for the report.
+- `results/summary/<machine-tag>/` — Tracked per-machine CSV/JSON summaries for charts and the report.
 
 ## Setup (Windows / VS Code)
 1. Clone the repository and open the folder in VS Code.
