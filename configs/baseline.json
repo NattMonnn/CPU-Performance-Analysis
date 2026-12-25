@@ -1,0 +1,40 @@
+{
+  "project": "CPE-202 CPU Performance Comparison PoC",
+  "alignment": {
+    "primary": "Compiler / Workload Variants",
+    "extension": "Multicore Scaling & Contention"
+  },
+  "protocol": {
+    "seed": 42,
+    "warmup_runs": 5,
+    "measured_trials": 30,
+    "cooldown_seconds": 0.2,
+    "unit_time": "ms",
+    "unit_memory": "MB"
+  },
+  "workloads": {
+    "matrix_multiply": {
+      "dimension": 512,
+      "repeats": 3
+    },
+    "reduction_sum": {
+      "length": 10000000
+    }
+  },
+  "conditions": {
+    "phase_1_variants": [
+      "python_pure",
+      "numpy_vectorized",
+      "cpp_O0",
+      "cpp_O2",
+      "cpp_O3",
+      "cpp_Os"
+    ],
+    "phase_2_thread_sweeps": [1, 2, 4, 8]
+  },
+  "output": {
+    "raw_dir": "results/raw",
+    "summary_dir": "results/summary",
+    "include_host_metadata": true
+  }
+}
